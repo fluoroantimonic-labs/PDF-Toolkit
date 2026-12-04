@@ -1,0 +1,6 @@
+{
+  "name": "PDF Toolkit",
+  "description": "Privacy-first browser PDF toolkit to merge, split, compress, and sign PDF files completely client-side with zero server uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
